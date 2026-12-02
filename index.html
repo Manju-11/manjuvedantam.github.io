@@ -1,288 +1,356 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>Manju Portfolio</title>
-    <script src="contact.js"></script>
-     <style>
-      @media (max-width: 768px) {
-        #navbar {
-          flex-wrap: wrap;
-          justify-content: space-around;
-          padding: 10px;
-        }
-
-        #intro h3 {
-          font-size: 16px;
-        }
-
-        .about_container,
-        .skills_container,
-        .education_container,
-        .projects_card,
-        .certifications_container,
-        .contact_container {
-          flex-direction: column !important;
-          display: flex !important;
-          align-items: center !important;
-        }
-
-        .project_card,
-        .skill_card,
-        .certifications_card,
-        .box,
-        .contact_container div {
-          max-width: 90vw !important;
-          width: 100%;
-        }
-
-        .certifications_container {
-          display: grid;
-          grid-template-columns: repeat(1, 1fr);
-        }
-
-        .projects_card {
-          grid-template-columns: 1fr;
-        }
-
-        .skills_container {
-          grid-template-columns: 1fr;
-        }
-
-        .certifications_sections,
-        .contact_section {
-          height: auto;
-        }
-      }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Manju Vedantam - Software professional focused on application development and AI-powered solutions, with experience in software testing and automation.">
+  <title>Manju Vedantam | Software & AI Application Development</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-<script>
-  document.getElementById("contact_form").addEventListener("submit", function (event) {
-    event.preventDefault(); // prevent actual form submission
-    const name = this.name.value;
-    const email = this.email.value;
-    const subject = this.subject.value;
-    const message = this.message.value;
-
-    if (name && email && subject && message) {
-      alert("Thank you for reaching out, " + name + "!");
-      this.reset(); // clears the form
-    } else {
-      alert("Please fill out all fields.");
-    }
-  });
-</script>
-
 <body>
-    <!--Navbar-->
-    <div id="navbar">
-        <a href="#intro" id="name">Manju</a>
-        <a href="#intro">Home</a>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#home">Manju V<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links">
         <a href="#about">About</a>
-        <a href="#education">Education</a>
+        <a href="#experience">Experience</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
-        <!--a href="#">Experience</a-->
+        <a href="#education">Education</a>
         <a href="#certifications">Certifications</a>
-        <a href="#contact">Contact</a>
-    </div>
-    <!--Intro-->
-    <div id="intro">
-        <h1>Hi I'm <span class="highlight">Manju Vedantam</span></h1>
-        <h3>A passionate Computer Science Graduate specializing in Web Development, .NET, SQL, and AI-based solutions.</h3>
-        <a href="#contact"><button>Contact Me</button></a>
-    </div>
-    <!--About-->
-    <div id="about" class="about_section">
-        <h1>About Me</h1>
-        <div class="about_container">
-            <div class="image">
-                 <img src="image.jpg" alt="image">
-            </div>
-            <div class="about">
-                 <h1>Who am I?</h1>
-                 <p>I have completed my Bachelor's degree in Computer Science and Engineering from G.Narayanamma Institute of Technology and Science (GNITS), Hyderabad. During my academic journey, I developed a strong interest in building software solutions that are both effective and user-friendly.
-                    <br>I have worked on projects using front-end technologies along with .NET and SQL for backend development. I am passionate about developing applications that solve real-world problems and enjoy learning new technologies to enhance my skills and contribute to impactful solutions.</p>
-                 <!--button>Download Resume</button-->
-            </div>
-        </div>
-    </div>
-    <!--Education-->
-    <div id="education" class="education_section">
-        <h1>Education</h1>
-        <div class="education_container">
-            <div class="box">
-                <h2>G.Narayanamma Institute of Technology and Science</h2>
-                <h3>Bachelor of Technology</h3>
-                <h2>August 2020 - June 2024</h2>
-                <h3>CGPA: 8.93/10<br>Hyderabad, Telangana</h3>
-            </div>
-            <div class="box">
-                <h2>Srichaitanya Jr College</h2>
-                <h3>MPC</h3>
-                <h2>June 2018 - June 2020</h2>
-                <h3>CGPA: 9.66/10<br>Hyderabad, Telangana</h3>
-            </div>
-             <div class="box">
-                <h2>Triveni Talent School</h2>
-                <h3>SSC</h3>
-                <h2>Completed June 2018</h2>
-                <h3>CGPA: 10/10<br>Kothagudem, Telangana</h3>
-            </div>          
-        </div>
-    </div>
-    <!--Skills-->
-    <div id="skills" class="myskills_section">
-        <h1>My skills</h1>
-        <div class="skills_container">
-            <div class="skill_card">
-                <h3 class="skill_title">Programming</h3>
-                <ul>
-                    <li>Java</li>
-                    <li>Python</li>
-                    <li>Javascript</li>
-                    <li>My Sql(databases)</li>
-                    <li>C,C++</li>
-                    <li>VB scipt(basics)</li>
-                </ul>
-            </div>
-             <div class="skill_card">
-                <h3 class="skill_title">Frameworks & Libraries:</h3>
-                <ul>
-                    <li>.NET</li>
-                    <li>ASP.NET</li>
-                    <li>Pandas, NumPy (Python for Data)</li>
-                </ul>
-            </div>
-             <div class="skill_card">
-                <h3 class="skill_title">Web Development</h3>
-                <ul>
-                    <li>HTML</li>
-                    <li>CSS</li>
-                    <li>Javascript</li>
-                    <li>Bootstrap</li>
-                </ul>
-            </div>
-             <div class="skill_card">
-                <h3 class="skill_title">Data Science & AI</h3>
-                <ul>
-                    <li>Machine Learning</li>
-                    <li>Artificial Intelligence</li>
-                    <li>Data Analysis</li>
-                    <li>Matplotlib, Seaborn</li>
-                </ul>
-            </div>
-            <div class="skill_card">
-                <h3 class="skill_title">Tools & IDEs</h3>
-                <ul>
-                    <li>Visual Studio</li>
-                    <li>Eclipse</li>
-                    <li>Anaconda Navigator</li>
-                    <li>SQL Server Management Studio (SSMS)</li>
-                    <li>Microsoft Excel,PowerPoint</li>
-                </ul>
-            </div>
-             <div class="skill_card">
-                <h3 class="skill_title">Soft Skills</h3>
-                <ul>
-                    <li>Problem Solving</li>
-                    <li>Analytical Thinking</li>
-                    <li>Team Collaboration</li>
-                    <li>Quick Learner</li>
-                </ul>
-            </div>
-        </div>
-        <br>
-    </div>
+        <a class="nav-contact" href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
 
-    <!--Projects-->
-    <div id="projects" class="projects_section">
-       <h1>My Projects</h1>
-        <div class="projects_card"> <!-- This is your grid container -->
-           <div class="project_card">
-           <img src="project1.jpg" alt="project1">
-           <h3 class="project_title">Customer Feedback and Review System</h3>
-           <p>Developed a web-based Customer Feedback and Review System using ASP.NET and SQL Server to collect, store, and analyze user feedback across various service parameters. The system allowed customers to submit detailed reviews, ratings, and improvement suggestions through a structured survey form. Implemented admin-level access to monitor submissions and export reports, enhancing decision-making. Optimized database interactions for efficient data retrieval and ensured a user-friendly interface for seamless feedback submission.</p>
+  <main>
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="availability"><span class="status-dot"></span> Software professional · Always learning and building</p>
+          <p class="eyebrow">HELLO, I'M</p>
+          <h1>Manju Vedantam.<br>I build <span>AI-powered solutions.</span></h1>
+          <p class="hero-description">
+            Software professional at Bank of America with experience in software testing and automation, focusing on application development and AI-powered solutions. Experienced in building intelligent applications using NLP, Large Language Models (LLMs), and prompt engineering.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">View My Work <span aria-hidden="true">↗</span></a>
+            <a class="button button-secondary" href="#contact">Get in Touch</a>
+          </div>
+          <div class="hero-facts">
+            <div><strong>2+</strong><span>Years in IT</span></div>
+            <div><strong>React</strong><span>Currently learning</span></div>
+            <div><strong>GNITS</strong><span>CSE graduate</span></div>
+          </div>
         </div>
-        <div class="project_card">
-            <img src="project2.avif" alt="project2">
-            <h3 class="project_title">Gen AI-powered Chatbot</h3>
-            <p>Developed a Generative AI-based chatbot using Python and Streamlit for an internal demo. The chatbot allows users to ask natural language questions and retrieves relevant information from uploaded Excel or PDF files. It is designed to handle trade and portfolio queries, providing data summaries, stock change insights, and contextual responses. </p>
+
+        <aside class="profile-card" aria-label="Professional profile summary">
+          <div class="profile-card-top">
+            <div class="avatar">MV</div>
+            <h2>Manju Vedantam</h2>
+            <p>Software Professional · Hyderabad, India</p>
+          </div>
+          <div class="profile-card-body">
+            <div class="profile-skill">
+              <span class="skill-icon icon-blue">✧</span>
+              <div><strong>AI & Generative AI</strong><small>Prompt Engineering, NLP, LLMs, AI Agents</small></div>
+            </div>
+            <div class="profile-skill">
+              <span class="skill-icon icon-green">{ }</span>
+              <div><strong>Programming & Database</strong><small>Java, Python, JavaScript, SQL</small></div>
+            </div>
+            <div class="profile-skill">
+              <span class="skill-icon icon-orange">&lt;/&gt;</span>
+              <div><strong>Application Development</strong><small>React, HTML, CSS, API integration</small></div>
+            </div>
+          </div>
+          <div class="profile-card-footer"><span class="status-dot"></span> Always learning. Always building.</div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="about">
+      <div class="container narrow">
+        <p class="section-kicker">A LITTLE ABOUT ME</p>
+        <h2 class="section-title">Curious by nature.<br><span>Driven to build.</span></h2>
+        <p class="section-lead">
+          I'm a Computer Science graduate from G. Narayanamma Institute of Science and
+          Technology, Hyderabad. I joined Bank of America in August 2024 and have
+          professional experience working with enterprise applications.
+        </p>
+        <p class="body-copy">
+         My work spans software testing, automation, and application development. 
+         I have developed AI-powered solutions using NLP, Large Language Models (LLMs), and prompt engineering, and I'm focused on building practical applications that solve real-world problems.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker">MY JOURNEY</p>
+          <h2 class="section-title">Professional <span>experience</span></h2>
         </div>
-        <div class="project_card">
-           <img src="project3.webp" alt="project1">
-           <h3 class="project_title">Car Booking Management System</h3>
-           <p>Designed and developed a responsive Car Booking Management System using HTML, CSS, and Bootstrap. The interface allows users to view available cars, select booking dates, and submit booking requests through a clean and user-friendly layout. Emphasized responsive design for seamless access across devices.</p>
-        </div>
-        <div class="project_card">
-           <img src="project4.jpg" alt="project1">
-           <h3 class="project_title">To-Do List App</h3>
-           <p>Developed a responsive To-Do List application using HTML, CSS, JavaScript, and Bootstrap. Users can add, edit, or delete tasks, and mark them as completed or pending with a single click. Integrated browser Local Storage to save tasks persistently, even after the browser is closed or refreshed. The app offers a simple and interactive UI for daily task tracking.</p>
-        </div>
-    </div>
-    <!--Certifications-->
-    <div id="certifications" class="certifications_sections">
-        <h1>Certifications</h1>
-        <div class="certifications_container">
-            <div class="certifications_card">
-                <h3>Agile Methodologies</h3>
-                <p>A course powered by IBM Developer Skills Network.</p>
-            </div>
-            <div class="certifications_card">
-               <h3>Front-End Technologies</h3>
-               <p>A course on Front-End Technologies in the framework of EPAM UpSkill India</p>
-            </div>
-            <div class="certifications_card">
-               <h3>Intoduction to Java</h3>
-               <p>A course on java powered by Coding Ninjas.</p>
-            </div>
-            <div class="certifications_card">
-               <h3>Machine learning Hackathon</h3>
-               <p>Completed a 5-week training in Machine Learning, powered by Brain-O-Vision.</p>
-            </div>
-            <div class="certifications_card">
-               <h3>SQL for Data Analysis</h3>
-               <p>Completed a course focused on writing optimized SQL queries, performing joins, aggregations, and data manipulation for reporting and analytics.</p>
-            </div>
-            <div class="certifications_card">
-               <h3>JavaScript Essentials</h3>
-               <p>Completed a course covering core JavaScript concepts including DOM manipulation, event handling, and asynchronous programming.</p>
-            </div>
-            <div class="certifications_card">
-               <h3>AI Bootcamp</h3>
-               <p>Completed a practical AI Bootcamp on Udemy covering fundamentals of Artificial Intelligence</p>
-            </div>
-            <div class="certifications_card">
-               <h3>Data Structures and Algorithms in C++</h3>
-               <p>A course powered by Coding Ninjas</p>
-            </div>
-        </div>
-    </div>
-    <!--Contact me-->
-    <div id="contact" class="contact_section">
-        <h1>Contact Me</h1>
-        <div class="contact_container">
+        <article class="experience-card">
+          <div class="experience-heading">
             <div>
-                <h2>Let's connect</h2>
-                <p>I welcome opportunities for project collaboration or professional growth. You may contact me at your convenience.</p>
-                <p><img src="email.png" alt="email">vmanju1163@gmail.com</p>
-                <a href="https://www.linkedin.com/in/vedantam-manju-bhargavi-336060225/" target="_blank" rel="noopener noreferrer"><img src="logo.png" alt="logo"></a>
+              <h3>Bank of America</h3>
+              <p class="muted">Software Professional · Hyderabad, India</p>
             </div>
-            <div>
-                <form id="contact_form">
-                    <input type="text" name="name" placeholder="Your Name" required>
-                    <input type="email" name="email" placeholder="Your Email" required>
-                    <input type="text" name="subject" placeholder="Subject" required>
-                    <textarea name="message" placeholder="Your message"></textarea>
-                    <button type="submit">Send Message</button>
-                </form>
-            </div>
+            <span class="date-pill">August 2024 – Present</span>
+          </div>
+          <ul class="detail-list">
+            <li>Developing frontend UI components and layouts using React for enterprise applications.</li>
+            <li>Working on an AI-powered catalogue platform that supports catalogue-specific inputs and natural language queries.</li>
+            <li>Developed a Natural Language to SQL Agent using NLP and Copilot to convert natural language questions into SQL queries.</li>
+            <li>Contributed to an AI-powered .NET to Java Migration Blueprint Generator to identify dependencies, risks, impact areas and migration recommendations.</li>
+            <li>Working on API integration to connect frontend components with backend services.</li>
+            <li>Experience in functional testing and automation for enterprise applications using Selenium.</li>
+          </ul>
+          <p class="note">Development responsibilities are ongoing and will be updated as the work progresses.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker">WHAT I WORK WITH</p>
+          <h2 class="section-title">Technical <span>skills</span></h2>
+          <p class="section-subtitle">Technologies and concepts I've used or am currently learning.</p>
         </div>
 
+
+
+
+<div class="skills-grid">
+  <article class="skill-card">
+    <div class="card-symbol blue-symbol">✧</div>
+    <h3>AI & Generative AI</h3>
+    <div class="tags">
+      <span>Prompt Engineering</span>
+      <span>Natural Language Processing</span>
+      <span>LLM Fundamentals</span>
+      <span>AI Agents</span>
+      <span>GitHub Copilot</span>
+    </div>
+  </article>
+
+  <article class="skill-card">
+    <div class="card-symbol purple-symbol">{ }</div>
+    <h3>Programming Languages</h3>
+    <div class="tags">
+      <span>Java</span>
+      <span>Python</span>
+      <span>C</span>
+      <span>JavaScript</span>
+    </div>
+  </article>
+
+  <article class="skill-card">
+    <div class="card-symbol green-symbol">&lt;/&gt;</div>
+    <h3>Web Development</h3>
+    <div class="tags">
+      <span>React</span>
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>REST APIs</span>
+      <span>API Integration</span>
+    </div>
+  </article>
+
+  <article class="skill-card">
+    <div class="card-symbol orange-symbol">▤</div>
+    <h3>Database & SQL</h3>
+    <div class="tags">
+      <span>SQL</span>
+      <span>SQL Server</span>
+    </div>
+  </article>
+
+  <article class="skill-card">
+    <div class="card-symbol blue-symbol">⌘</div>
+    <h3>Tools & Platforms</h3>
+    <div class="tags">
+      <span>Bitbucket</span>
+      <span>GitHub</span>
+      <span>IntelliJ IDEA</span>
+      <span>Visual Studio</span>
+      <span>Eclipse</span>
+    </div>
+  </article>
+</div>
+
+
+
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker">SELECTED WORK</p>
+          <h2 class="section-title">Projects I've <span>worked on</span></h2>
+          <p class="section-subtitle">AI-powered projects and application development.</p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-visual project-visual-ai"><span>NL</span><small>Natural language → SQL</small></div>
+            <div class="project-content">
+              <p class="project-type">AI · NLP · DATABASE</p>
+              <h3>Natural Language to SQL Agent</h3>
+              <p>An AI-powered agent that uses natural language questions to generate SQL queries with Copilot, making it easier to interact with databases using plain text.</p>
+              <div class="project-tech"><span>Python</span><span>SQL</span><span>NLP</span><span>Copilot</span></div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-visual project-visual-feedback"><span>↗</span><small>.NET → Java</small></div>
+            <div class="project-content">
+              <p class="project-type">GENERATIVE AI · CODE MIGRATION</p>
+              <h3>.NET to Java Migration Blueprint Generator</h3>
+              <p>An AI-powered solution designed to analyze legacy .NET applications and generate a migration blueprint for Java Spring Boot, including dependencies, risks, impact areas and recommendations.</p>
+              <div class="project-tech"><span>AI</span><span>LLMs</span><span>.NET</span><span>Java</span><span>Spring Boot</span></div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-visual project-visual-ai"><span>AI</span><small>Catalogue-based AI platform</small></div>
+            <div class="project-content">
+              <p class="project-type">REACT · AI APPLICATION</p>
+              <h3>AI-Powered Catalogue Platform</h3>
+              <p>A React-based platform with multiple catalogues, each supporting its own set of inputs. Users can also ask new questions in plain text. UI development is in progress, with API integration planned once the APIs are available.</p>
+              <div class="project-tech"><span>React</span><span>JavaScript</span><span>AI</span><span>API Integration</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="education">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker">ACADEMIC BACKGROUND</p>
+          <h2 class="section-title">My <span>education</span></h2>
+        </div>
+        <div class="education-list">
+          <article class="education-card">
+            <div><h3>B.Tech · Computer Science and Engineering</h3><p>G. Narayanamma Institute of Science and Technology, Hyderabad</p></div>
+            <div class="education-meta"><strong>8.94 / 10</strong><span>2020 – 2024</span></div>
+          </article>
+          <article class="education-card">
+            <div><h3>Intermediate · MPC</h3><p>Sri Chaitanya Junior College, Hyderabad</p></div>
+            <div class="education-meta"><strong>9.66 / 10</strong><span>2018 – 2020</span></div>
+          </article>
+          <article class="education-card">
+            <div><h3>SSC</h3><p>Triveni Talent School</p></div>
+            <div class="education-meta"><strong>10 / 10</strong><span>2018</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+   
+<section class="section" id="certifications">
+  <div class="container">
+    <div class="section-heading">
+      <p class="section-kicker">CONTINUOUS LEARNING</p>
+      <h2 class="section-title">Training & <span>certifications</span></h2>
     </div>
 
+    <div class="cert-grid">
+      <article class="cert-card">
+        <span class="cert-mark">01</span>
+        <div>
+          <h3>React Development Course</h3>
+          <p>NamasteDev</p>
+        </div>
+      </article>
 
+      <article class="cert-card">
+        <span class="cert-mark">02</span>
+        <div>
+          <h3>AI Engineer Course</h3>
+          <p>Udemy</p>
+        </div>
+      </article>
+
+      <article class="cert-card">
+        <span class="cert-mark">03</span>
+        <div>
+          <h3>AI Awareness</h3>
+          <p>Skillsoft</p>
+        </div>
+      </article>
+
+      <article class="cert-card">
+        <span class="cert-mark">04</span>
+        <div>
+          <h3>Front-End Development</h3>
+          <p>EPAM UpSkill India</p>
+        </div>
+      </article>
+
+      <article class="cert-card">
+        <span class="cert-mark">05</span>
+        <div>
+          <h3>Introduction to Java</h3>
+          <p>Coding Ninjas</p>
+        </div>
+      </article>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-panel">
+        <div>
+          <p class="section-kicker">LET'S CONNECT</p>
+          <h2 class="section-title">Have an opportunity<br>or just want to <span>say hello?</span></h2>
+          <p class="section-subtitle">I'm always happy to connect, learn and discuss interesting ideas.</p>
+        </div>
+        <div class="contact-actions">
+          <a class="button button-primary" href="mailto:vmanju1163@gmail.com">Email Me ↗</a>
+          <a class="button button-secondary" href="https://www.linkedin.com/in/vedantam-manju-bhargavi-336060225/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a class="text-link" href="https://github.com/manju-11" target="_blank" rel="noopener noreferrer">GitHub profile ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#home">Manju<span>.</span></a>
+      <p>Designed and built by Manju Vedantam · <span id="year"></span></p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.querySelector(".menu-toggle");
+    const navLinks = document.querySelector(".nav-links");
+
+    menuToggle.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("is-open");
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+    });
+
+    navLinks.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("is-open");
+        menuToggle.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
